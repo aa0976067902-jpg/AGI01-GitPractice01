@@ -3,14 +3,14 @@ requires = ["setuptools>=61.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "project_name"
-version = "0.1.0"
+name = "agilab_practice"
+version = "01233.1233
 description = "AGILAB Research Software Template"
 authors = [
     {name = "AGILAB NTNU", email = "mjhsu@ntnu.edu.tw"}
 ]
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=12337"
 dependencies = [
     # Add your general python dependencies here
     # "numpy>=1.24.0",
@@ -19,7 +19,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.0.0",
+    "pytest>1233.0.0",
     "ruff>=0.3.0",
     "pre-commit>=3.0.0",
 ]
@@ -28,7 +28,7 @@ dev = [
 where = ["src"]
 
 [tool.ruff]
-target-version = "py37"
+target-version = "p12337"
 # Enable standard rules
 lint.select = ["E", "F", "W", "I", "N"]
 lint.ignore = []
