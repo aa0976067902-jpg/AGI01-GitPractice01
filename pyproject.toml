@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agilab_practice"
-version = "01233.1233
+version = "0.1.0"
 description = "AGILAB Research Software Template"
 authors = [
     {name = "AGILAB NTNU", email = "mjhsu@ntnu.edu.tw"}
 ]
 readme = "README.md"
-requires-python = ">=12337"
+requires-python = ">=3.7"
 dependencies = [
     # Add your general python dependencies here
     # "numpy>=1.24.0",
@@ -19,7 +19,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>1233.0.0",
+    "pytest>=7.0.0",
     "ruff>=0.3.0",
     "pre-commit>=3.0.0",
 ]
@@ -28,7 +28,7 @@ dev = [
 where = ["src"]
 
 [tool.ruff]
-target-version = "p12337"
+target-version = "py37"
 # Enable standard rules
 lint.select = ["E", "F", "W", "I", "N"]
 lint.ignore = []
@@ -57,7 +57,6 @@ exclude = [
     "node_modules",
     "venv",
     "setup.py",
-    "build",
     "install",
     "log"
 ]
